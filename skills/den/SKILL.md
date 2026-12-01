@@ -1,6 +1,6 @@
 ---
 name: den
-description: Control Den Browser via the den CLI: manage Desks, Boards, Sheets, and Drawer items; interact with Web, Terminal, and Inspection Boards; launch Hunk/Nvim/Yazi; and display temporary HTML visualizations.
+description: Control Den Browser via the den CLI to manage Desks, Boards, Sheets, and Drawer items, interact with Web, Terminal, and Inspection Boards, launch Hunk/Nvim/Yazi, and display temporary HTML visualizations.
 ---
 
 # Den Browser (`den`)
